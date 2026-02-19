@@ -1,6 +1,6 @@
 # 📰 News Feed Simulator
 
-**Sigit Kurnia Hartawan | 123140033 | Tugas 2 **  
+**Sigit Kurnia Hartawan | 123140033 | Tugas 2**  
 Pengembangan Aplikasi Mobile IF25-22017
 
 ---
