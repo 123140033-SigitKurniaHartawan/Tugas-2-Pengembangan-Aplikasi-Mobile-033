@@ -17,7 +17,7 @@ Aplikasi ini dibuat sebagai implementasi konsep **Kotlin Coroutines** dan **Flow
 
 | Tampilan 1 | Tampilan 2 |
 |------------|------------|
-| <img src="assets/preview1.png" width="250"/> | <img src="assets/preview2.png" width="250"/> |
+| <img width="714" height="1599" alt="Image" src="https://github.com/user-attachments/assets/25e99b88-aa20-47b0-899c-92c20022432f" /> | <img src="assets/preview2.png" width="250"/> |
 
 | Tampilan 3 | Tampilan 4 |
 |------------|------------|
