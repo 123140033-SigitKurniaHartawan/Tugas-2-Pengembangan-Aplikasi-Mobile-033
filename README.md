@@ -13,6 +13,17 @@ Aplikasi ini dibuat sebagai implementasi konsep **Kotlin Coroutines** dan **Flow
 
 ---
 
+## Preview Aplikasi
+
+| Tampilan 1 | Tampilan 2 |
+|------------|------------|
+| <img src="assets/preview1.png" width="250"/> | <img src="assets/preview2.png" width="250"/> |
+
+| Tampilan 3 | Tampilan 4 |
+|------------|------------|
+| <img src="assets/preview3.png" width="250"/> | <img src="assets/preview4.png" width="250"/> |
+
+
 ## Cara Menggunakan Aplikasi
 
 1. **Pilih Kategori** — Tap salah satu kategori di bagian atas (`💻 Tech`, `🍜 Food`, `🌿 Nature`, `📈 Finance`) untuk memfilter berita yang ditampilkan
