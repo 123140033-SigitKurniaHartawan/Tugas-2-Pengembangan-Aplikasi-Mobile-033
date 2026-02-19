@@ -17,11 +17,11 @@ Aplikasi ini dibuat sebagai implementasi konsep **Kotlin Coroutines** dan **Flow
 
 | Tampilan 1 | Tampilan 2 |
 |------------|------------|
-| <img width="714" height="1599" alt="Image" src="https://github.com/user-attachments/assets/25e99b88-aa20-47b0-899c-92c20022432f" /> | <img src="assets/preview2.png" width="250"/> |
+| <img width="200" height="1599" alt="Image" src="https://github.com/user-attachments/assets/25e99b88-aa20-47b0-899c-92c20022432f" /> | <img width="200" height="1599" alt="Image" src="https://github.com/user-attachments/assets/36c82b8e-cbd8-475d-a583-21d9638a6759" /> |
 
 | Tampilan 3 | Tampilan 4 |
 |------------|------------|
-| <img src="assets/preview3.png" width="250"/> | <img src="assets/preview4.png" width="250"/> |
+| <img width="200" height="1599" alt="Image" src="https://github.com/user-attachments/assets/468e05ef-1895-4cce-b5c4-c9d8aa1a2126" /> | <img width="200" height="1599" alt="Image" src="https://github.com/user-attachments/assets/c29e3ce7-dcd6-43fc-bff1-0f398968f80e" /> |
 
 
 ## Cara Menggunakan Aplikasi
